@@ -21,7 +21,7 @@
 <p align="center"><sub>
   Latest stable <a href="https://docs.armbian.com/releases/26.11/"><b>26.11.3</b></a> (25 Nov 2026) &nbsp;·&nbsp;
   next <a href="https://docs.armbian.com/releases/release-model/"><b>27.2</b></a> by the end of February 2027 &nbsp;·&nbsp;
-  <b>157</b> boards with standard support, <b>249</b> community
+  <b>157</b> boards with standard support, <b>250</b> community
 </sub></p>
 <!-- /auto:public-status -->
 
